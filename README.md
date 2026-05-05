@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**SaidaSujal/SaidaSujal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Sujal Saida**, a 3rd-year IT student passionate about building real-world solutions using **Artificial Intelligence & Machine Learning**.
 
-Here are some ideas to get you started:
+I believe in learning by doing — turning AI concepts into actual working projects, one step at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently diving deep into:
+
+- 🤖 Artificial Intelligence & Machine Learning
+- 🧠 Deep Learning & Neural Networks
+- 🐍 Python Development
+- 📊 Data Science & Model Building
+- 🌐 Web Technologies
+
+---
+
+## 🚀 Current Focus
+
+- Building hands-on AI/ML based projects from scratch
+- Strengthening Python and data science fundamentals
+- Learning core ML algorithms and applying them to real problems
+- Growing my skills through consistent practice and experimentation
+
+---
+
+## 🛠 Tech Stack
+
+**Languages:** Python | HTML | CSS
+
+**Tools & Libraries:** Git/GitHub | NumPy | Pandas | Scikit-learn | Matplotlib
+
+---
+
+## 🎯 Career Vision
+
+To become a skilled AI/ML engineer who builds intelligent systems that solve meaningful real-world problems.
+
+---
+
+⭐ *Learning every day, building every week, growing every month.*
